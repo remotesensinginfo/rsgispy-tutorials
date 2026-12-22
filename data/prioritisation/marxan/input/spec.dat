@@ -1,0 +1,60 @@
+id,prop,spf,name
+1,0.3,2,0_20 Hard Depression
+2,0.3,2,0_20 Hard Flat
+3,0.3,2,0_20 Hard Ridge
+4,0.3,2,0_20 Hard Slope
+5,0.3,2,0_20 Muddy Depression
+6,0.3,2,0_20 Muddy Flat
+7,0.3,2,0_20 Muddy Ridge
+8,0.3,2,0_20 Muddy Slope
+9,0.3,2,0_20 Sandy Depression
+10,0.3,2,0_20 Sandy Flat
+11,0.3,2,0_20 Sandy Ridge
+12,0.3,2,0_20 Sandy Slope
+13,0.3,2,20_50 Hard Depression
+14,0.3,2,20_50 Hard Flat
+15,0.3,2,20_50 Hard Ridge
+16,0.3,2,20_50 Hard Slope
+17,0.3,2,20_50 Muddy Depression
+18,0.3,2,20_50 Muddy Flat
+19,0.3,2,20_50 Muddy Ridge
+20,0.3,2,20_50 Muddy Slope
+21,0.3,2,20_50 Sandy Depression
+22,0.3,2,20_50 Sandy Flat
+23,0.3,2,20_50 Sandy Ridge
+24,0.3,2,20_50 Sandy Slope
+25,0.3,2,200plus Hard Depression
+26,0.3,2,200plus Hard Flat
+27,0.3,2,200plus Hard Ridge
+28,0.3,2,200plus Hard Slope
+29,0.3,2,200plus Muddy Depression
+30,0.3,2,200plus Muddy Flat
+31,0.3,2,200plus Muddy Ridge
+32,0.3,2,200plus Muddy Slope
+33,0.3,2,200plus Sandy Depression
+34,0.3,2,200plus Sandy Flat
+35,0.3,2,200plus Sandy Ridge
+36,0.3,2,200plus Sandy Slope
+37,0.3,2,200plus Undefined Depression
+38,0.3,2,200plus Undefined Flat
+39,0.3,2,200plus Undefined Ridge
+40,0.3,2,200plus Undefined Slope
+41,0.3,2,50_200 Hard Depression
+42,0.3,2,50_200 Hard Flat
+43,0.3,2,50_200 Hard Ridge
+44,0.3,2,50_200 Hard Slope
+45,0.3,2,50_200 Muddy Depression
+46,0.3,2,50_200 Muddy Flat
+47,0.3,2,50_200 Muddy Ridge
+48,0.3,2,50_200 Muddy Slope
+49,0.3,2,50_200 Sandy Depression
+50,0.3,2,50_200 Sandy Flat
+51,0.3,2,50_200 Sandy Ridge
+52,0.3,2,50_200 Sandy Slope
+53,0.3,2,50_200 Undefined Flat
+54,0.3,2,50_200 Undefined Ridge
+55,0.3,2,50_200 Undefined Slope
+56,0.3,2,spngreefs
+57,0.3,2,bullkelp
+58,0.3,2,giantkelp
+59,0.3,2,kelpgen

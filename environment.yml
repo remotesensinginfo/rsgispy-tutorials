@@ -33,9 +33,9 @@ dependencies:
   - nbformat
   - ipykernel
   - pip:
-      # The notebooks need rsgispy 0.5.1 or later. rsgispy from GitHub until
-      # that release is on PyPI; then use
-      # "rsgispy[classification,regression,xgboost,mapping,dataaccess,stats,vector,modelling,unmixing,numba]>=0.5.1"
+      # The notebooks need rsgispy 0.5.1 or later (section 14 needs 0.8.0).
+      # rsgispy from GitHub until that release is on PyPI; then use
+      # "rsgispy[classification,regression,xgboost,mapping,dataaccess,stats,vector,modelling,unmixing,numba]>=0.8.0"
       - "rsgispy[classification,regression,xgboost,mapping,dataaccess,stats,vector,modelling,unmixing,numba] @ git+https://github.com/remotesensinginfo/rsgispy.git@main"
       # Optional: only the ICESat-2 download and C-SHELPh notebooks need these
       # - icepyx

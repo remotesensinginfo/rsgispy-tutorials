@@ -5,7 +5,7 @@ a pure-Python library for remote sensing and GIS data processing built on
 rasterio, GeoPandas, NumPy and scikit-learn. The tutorials start with
 reading an image and calculating an index, and build up to classification,
 regression, change detection, spectral unmixing, hydrology, chained
-tile-graph workflows and three case studies.
+tile-graph workflows, three case studies and conservation prioritisation.
 
 The tutorials are a port of the
 [RSGISLib tutorials](https://github.com/remotesensinginfo/rsgislib-tutorials)
@@ -13,8 +13,9 @@ to rsgispy, reorganised so that each section builds on the ones before it.
 
 ## Installation
 
-The notebooks need **rsgispy 0.5.1** or later. Create the conda environment
-(it installs rsgispy and everything the notebooks use), then start JupyterLab:
+The notebooks need **rsgispy 0.5.1** or later, and section 14 needs **0.8.0** or
+later. Create the conda environment (it installs rsgispy and everything the
+notebooks use), then start JupyterLab:
 
 ```bash
 conda env create -f environment.yml
@@ -88,6 +89,11 @@ data.
 | | [04_finding_endmembers](13_case_study_wetland_mapping/04_finding_endmembers.ipynb) | Estimating the number of endmembers (HySime, HFC), extracting them from the image (ATGP, VCA, N-FINDR, PPI) and comparing the results with the published method | ~1 min |
 | | [05_mesma_and_comparison](13_case_study_wetland_mapping/05_mesma_and_comparison.ipynb) | A spectral library from the pure pixels, library pruning (EAR, MASA, CoB, IES), MESMA, AutoMCU fraction uncertainty and a comparison with the published method | ~4 min |
 | | [06_endmember_sensitivity](13_case_study_wetland_mapping/06_endmember_sensitivity.ipynb) | How sensitive the published method is to the endmember selection: a bootstrap of the pure pixels, one-at-a-time and Sobol (SALib) sensitivity analysis of the selection rules, and the spread between methods | ~6 min |
+| **14. Conservation prioritisation** | [01_planning_units](14_prioritisation/01_planning_units.ipynb) | A grid of planning units over the sea of British Columbia, and the cost of each from vessel traffic | < 1 min |
+| | [02_features_and_targets](14_prioritisation/02_features_and_targets.ipynb) | The area of 59 habitats in every unit, targets, boundaries, and checking against the original Marxan files | < 1 min |
+| | [03_prioritisation](14_prioritisation/03_prioritisation.ipynb) | Designing a marine protected area network: exact solution, simulated annealing compared with Marxan, calibrating the penalty factors, iterations and boundary length modifier, selection frequency | ~2 min |
+| | [04_scenarios](14_prioritisation/04_scenarios.ipynb) | How the network changes with compactness, targets, locked units, existing protected areas and costs | ~3 min |
+| | [05_exact_vs_annealing](14_prioritisation/05_exact_vs_annealing.ipynb) | The exact solver and simulated annealing compared: running them, how good the results are, whether they choose the same places, and how to compare prioritisations | ~3 min |
 
 Run times are from a recent laptop (Apple M2 Max). The notebooks in
 section 12 need a user account with each data provider. They read the login
@@ -95,8 +101,13 @@ details from a credentials file you create, as each notebook explains; none
 of the other sections need them, because they use the data in `data/`.
 Section 13 builds on the rsgispy guide
 [Spectral unmixing for wetland mapping (TropWet)](https://rsgispy.readthedocs.io/en/latest/guides/spectral_unmixing.html)
-and uses the Landsat images of section 6. The
-C-SHELPh notebook needs the optional `cshelph` package and the ICESat-2 data
+and uses the Landsat images of section 6. Section 14 is a port of an ArcMap and
+Marxan practical (University of Queensland, CONS7021) downloaded from
+[marxansolutions.org](https://marxansolutions.org/software/), with data from the
+British Columbia Marine Conservation Analysis (2011); it does not need ArcMap
+or Marxan, and the rsgispy guide
+[Conservation prioritisation](https://rsgispy.readthedocs.io/en/latest/guides/prioritisation.html)
+describes the method. The C-SHELPh notebook needs the optional `cshelph` package and the ICESat-2 data
 downloaded by `12_downloading_data/08_icepyx_download_icesat2`.
 
 ## For RSGISLib users
